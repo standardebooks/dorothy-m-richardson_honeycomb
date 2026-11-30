@@ -69,8 +69,8 @@
 		<link href="https://en.wikipedia.org/wiki/Vilhelm_Hammersh%C3%B8i" refines="#artist" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n83032886.html" refines="#artist" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
-		<dc:contributor id="transcriber-1">Mary Glen Krause</dc:contributor>
-		<meta property="file-as" refines="#transcriber-1">Krause, Mary Glen</meta>
+		<dc:contributor id="transcriber-1">Mary Glenn Krause</dc:contributor>
+		<meta property="file-as" refines="#transcriber-1">Krause, Mary Glenn</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-2">Jens Sadowski</dc:contributor>
 		<meta property="file-as" refines="#transcriber-2">Sadowski, Jens</meta>
